@@ -2,10 +2,18 @@ In this iteration you need to give the requirements your project should meet, an
 
 Your team's submission should include the following.
 
-0. **Project/Product Title**
-1. **Team Info:** Include team's name, team members' names.
-2. **Vision Statement:** Summarize your project in a few sentences.
-3. **Feature List:** List the features of final product. If the project/product is in an area that is something not common knowledge, include a **Domain Analysis** along with your features -- [Some details here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).
+# Donaldson YouTube Comments Analysis
+## Team Info
+Team Name: DIY (Donaldson Information for YouTube) 
+* Andrew DiFranco
+* Minh Le
+* McKinley Padgett
+* Dissy Vargas
+
+## Vision Statement:
+We will gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. 
+## Feature List
+List the features of final product. If the project/product is in an area that is something not common knowledge, include a **Domain Analysis** along with your features -- [Some details here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).
 4. **UML Use Case Diagram:** Draw your system's use case model and include here.
 5. **UI Sketches:** (aka storyboards/mocks) Key UI elements to help express your vision. If it is a phone app you are encouraged to use one of the many nice storyboarding tools for this. Focus on the non-trivial aspects of the app, not the obvious features such as login or change password.
 6. **Key use-cases:** You don't need to write a long list of use-cases; instead we want use-cases only for complex multi-step processes which are not obvious from the UI sketches. For example, "login" in most applications is a self-explanatory process so you do not need to make a use-case for it. Also if your storyboards/mocks clearly show the stepwise sequence there is no need to repeat that information in a use-case. If you don't have any key use-cases it is a sign your project is too data-centric: it has no interesting algorithms in it.
