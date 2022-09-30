@@ -15,7 +15,8 @@ We will gather data and information from YouTube and analyze it for the users’
 List the features of final product. If the project/product is in an area that is something not common knowledge, include a **Domain Analysis** along with your features -- [Some details here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).
 
 ## UML Use Case Diagram
-![dSonUML drawio](https://user-images.githubusercontent.com/100322424/192935223-27ffddc0-7736-4768-aa92-9414cb910a51.png)
+
+![newSon drawio](https://user-images.githubusercontent.com/100322424/193341801-43820a1c-3d30-4ec7-9aa2-8313f55e391e.png)
 
 ## UI Sketches
 (aka storyboards/mocks) Key UI elements to help express your vision. If it is a phone app you are encouraged to use one of the many nice storyboarding tools for this. Focus on the non-trivial aspects of the app, not the obvious features such as login or change password.
