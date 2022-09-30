@@ -10,45 +10,25 @@ Team Name: DIY (Donaldson Information for YouTube)
 * McKinley Padgett
 * Dissy Vargas
 ## Vision Statement
-We will gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. 
+We want to develop a system made to gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. Ideally, our system would use an API to gather information from various companies/keywords, it would then analyze the comments and mark it as positive or negative. With that information, our system would analyze and create visualizations (i.e. infographics) to showcase the results. 
 ## Feature List
-List the features of final product. If the project/product is in an area that is something not common knowledge, include a **Domain Analysis** along with your features -- [Some details here](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml#domain-modeling).
+* Allow Donaldson Employees to input new companies/keywords to provide analysis
+* Show the recorded information through infographics 
+* Separate the information into categories (positive/negative)
+* Allow Donaldson to configure data 
 
 ## UML Use Case Diagram
-
 ![newSon drawio](https://user-images.githubusercontent.com/100322424/193341801-43820a1c-3d30-4ec7-9aa2-8313f55e391e.png)
+
+[Use Case Diagram](https://app.diagrams.net/)
 
 ## UI Sketches
 (aka storyboards/mocks) Key UI elements to help express your vision. If it is a phone app you are encouraged to use one of the many nice storyboarding tools for this. Focus on the non-trivial aspects of the app, not the obvious features such as login or change password.
 ## Key use-cases
-You don't need to write a long list of use-cases; instead we want use-cases only for complex multi-step processes which are not obvious from the UI sketches. For example, "login" in most applications is a self-explanatory process so you do not need to make a use-case for it. Also if your storyboards/mocks clearly show the stepwise sequence there is no need to repeat that information in a use-case. If you don't have any key use-cases it is a sign your project is too data-centric: it has no interesting algorithms in it.
+* Employees can input new values to generate new reports 
+* Infographics can be pulled to use during meetings 
+* Found data will be put into categories to assist the company in business research 
 ## Architecture
+**Software:** The main software we will be working with is the YouTube API. It will allow us to gather necessary information about the companies/powertrains from YouTube. We will also be including Python for the data visualization portion of our software.  
+
 Describe the major packages, components, and your proposed deployment methodology. Include a listing of Frameworks, libraries, tools, etc. you plan to use.
-8. While no code is required for this submission, you should be downloading and installing various frameworks you have not used before, reading the documentation on how to use those frameworks, installing, running, and playing with provided demo examples, etc. You are also encouraged to develop one-off prototypes if you need to check feasibility of a design idea.
-9. If your project is a variation on an existing application, mention somewhere the application and describe how you plan to make your project different.
-
-Make sure you have been thorough in your requirements. Some common incompletenesses include:
-
-* Your overview is incredibly vague and lacks concrete features or requirements that show you put some real time into thinking about your design.
-* Features apparent from the vision statement and UI sketches are missing from the feature list, or key features are not appearing in any UI sketch.
-* An important sequence of actions is not made clear in either UI sketches or a use-case.
-
-### Submission
-
-1. Team leader creates a project repository in GitHub, share with all team members.
-2. In the **Wiki** pages of the repo, create a page named **“Iteration 1 - Requirements”**. Submit all requirements (above) in this page.
-3. Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
-4. You will need to make a well-organized and readable wiki.
-5. Use [draw.io](http://draw.io/) to draw UML Use Case Model.
-6. Use [draw.io](http://draw.io/) to draw UI sketches (type UI in the search box). You can use other UI design tools available (see below in the reading list).
-7. For UI sketches, you can scan them in if drawn by hand, or you can use a tool. All that matters is that they are easy to read. Some good UI prototyping tools are listed on the course [tools page](https://github.com/edogdu/software_engineering_course/wiki/Tools).
-8. Print the wiki page as PDF and upload to BB.
-
-### Reading
-
-* [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
-* [JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
-* [UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
-* [Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
-
-_(Adapted from http://pl.cs.jhu.edu/oose/index.shtml)_
