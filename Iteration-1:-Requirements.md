@@ -23,8 +23,7 @@ We want to develop a system made to gather data and information from YouTube and
 [Use Case Diagram](https://app.diagrams.net/)
 
 ## UI Sketches
-![UISketch1](https://user-images.githubusercontent.com/100322424/193442241-a119a70b-7690-49be-92cf-2d149e8d5c74.png)
-![UISketch2](https://user-images.githubusercontent.com/100322424/193442248-bc2a571d-43f1-4588-80af-21a49af331b1.png)
+![UISketch1](https://user-images.githubusercontent.com/100322424/193442241-a119a70b-7690-49be-92cf-2d149e8d5c74.png)![UISketch2](https://user-images.githubusercontent.com/100322424/193442248-bc2a571d-43f1-4588-80af-21a49af331b1.png)
 
 ## Key use-cases
 * Employees can input new values to generate new reports 
