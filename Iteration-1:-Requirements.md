@@ -30,6 +30,6 @@ We want to develop a system made to gather data and information from YouTube and
 * Infographics can be pulled to use during meetings 
 * Found data will be put into categories to assist the company in business research 
 ## Architecture
-**Software:** The main software we will be working with is the YouTube API. It will allow us to gather necessary information about the companies/powertrains from YouTube. We will also be including Python for the data visualization portion of our software.  
+**Software:** The main software we will be working with is the YouTube API. It will allow us to gather necessary information about the companies/powertrains from YouTube. We will also be including Python as the main language in the backend and Panda Notebook for data visualization.
 
 Describe the major packages, components, and your proposed deployment methodology. Include a listing of Frameworks, libraries, tools, etc. you plan to use.
