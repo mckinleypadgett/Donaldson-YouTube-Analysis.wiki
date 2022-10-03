@@ -1,7 +1,3 @@
-In this iteration you need to give the requirements your project should meet, and an outline of the planned architecture.
-
-Your team's submission should include the following.
-
 # Donaldson YouTube Comments Analysis
 ## Team Info
 Team Name: DIY (Donaldson Information for YouTube) 
