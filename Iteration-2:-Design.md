@@ -1,12 +1,17 @@
 Your document needs to include all of the following components.
 
-# Project/Product Title
+# Donaldson YouTube Comments Analysis
 
 # Team Info:
- Include team's name, team members' names.
+ Team Name: DIY (Donaldson Information for YouTube)
+
+* Andrew DiFranco
+* Minh Le
+* McKinley Padgett
+* Dissy Vargas
 
 # Vision Statement: 
-Summarize your project in a few sentences.
+We want to develop a system made to gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. Ideally, our system would use an API to gather information from various companies/keywords, it would then analyze the comments and mark it as positive or negative. With that information, our system would analyze and create visualizations (i.e. infographics) to showcase the results.
 
 # Feature List:
 Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
@@ -23,7 +28,7 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 # Architecture: 
 Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
-Include an architecture overview paragraph so we can see you have a basic understanding of the components and how they will interact.
+Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 * Include a picture of how your stack will appear in deployment if it is not standard.
 * Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
 * List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
@@ -39,6 +44,9 @@ Include an architecture overview paragraph so we can see you have a basic unders
 * You are required to have at least something there, including a hundred (or more) lines of original code. Please add a sentence or two to the wiki under this heading describing your initial implementation.
 * All members of the group need to be able to have the dev stack stood up on their own development platform.
 * Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
+# Project Timeline:
+* Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
+* Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
 # Submission
 1. In the Wiki pages of the repo, create a page named “Iteration 2 - Design”. Submit all requirements (above) in this page.
 1. Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
