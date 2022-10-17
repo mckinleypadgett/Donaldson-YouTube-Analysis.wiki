@@ -5,16 +5,23 @@ Your document needs to include all of the following components.
 # Team Info:
  Team Name: DIY (Donaldson Information for YouTube)
 
-* Andrew DiFranco
 * Minh Le
-* McKinley Padgett
 * Dissy Vargas
+* Andrew DiFranco
+* McKinley Padgett
+
 
 # Vision Statement: 
 We want to develop a system made to gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. Ideally, our system would use an API to gather information from various companies/keywords, it would then analyze the comments and mark it as positive or negative. With that information, our system would analyze and create visualizations (i.e. infographics) to showcase the results.
 
 # Feature List:
 Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
+### Key Features
+1. Data Collection
+   a. Use company list provided by Donaldson to create a list of YouTube channel ids for companies that have a YouTube channel 
+2. Analysis
+3. Report
+### If Time Permits
 
 # UML Use Case Diagram: 
 Improved use case model from the previous iterations.
@@ -27,6 +34,25 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 
 # Architecture: 
 Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+
+**Backend:**
+* Python
+* JSON
+
+**Frontend:**
+* HTML
+* CSS
+* JavaScript
+
+**Database/Server:**
+* MySQL
+* AWS
+
+**APIs/Packages:**
+* YouTube Data API
+* Google API Client Library for Python
+* Pandas library for Python
+* Seaborn library for Python
 
 Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 * Include a picture of how your stack will appear in deployment if it is not standard.
@@ -60,4 +86,4 @@ Include an architecture overview diagram (UML subsystem diagram) and its explana
 * [JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
 * [UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
 * [Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
-* [Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns)
+* [Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns
