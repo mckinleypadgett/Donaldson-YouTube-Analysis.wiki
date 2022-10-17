@@ -21,6 +21,7 @@ We want to develop a system made to gather data and information from YouTube and
 [Use Case Diagram](https://app.diagrams.net/)
 
 ## UI Sketches
+
 ![UISketches](https://user-images.githubusercontent.com/100322424/193494907-3bd1feb5-2d6f-4602-8836-3ec871b1cf6f.png)
 
 ## Key use-cases
