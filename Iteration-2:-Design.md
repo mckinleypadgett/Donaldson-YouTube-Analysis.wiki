@@ -24,6 +24,8 @@ Improved list the features from the previous iteration. Identify key features of
 ### If Time Permits
 
 # UML Use Case Diagram: 
+![USECASE drawio (1)](https://user-images.githubusercontent.com/114169847/196304605-919df63c-7e18-484e-9288-31e4e8e2ae93.png)
+
 Improved use case model from the previous iterations.
 
 # Key use-cases: 
