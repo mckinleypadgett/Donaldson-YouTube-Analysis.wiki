@@ -10,7 +10,7 @@ We want to develop a system made to gather data and information from YouTube and
 ## Feature List
 * Collect public user data from Youtube with Keywords
 * Perform data analysis on data with filters/ infographics
-** Further sort by powertrains/ comment sentiment rating, e.g.
+* *  Further sort by powertrains/ comment sentiment rating, e.g.
 * Summarize key findings in an auto-generated report
 * Separate the information into categories (positive/negative)
 
