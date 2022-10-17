@@ -16,8 +16,6 @@ We want to develop a system made to gather data and information from YouTube and
 
 
 ## UML Use Case Diagram
-![newSon drawio](https://user-images.githubusercontent.com/100322424/193341801-43820a1c-3d30-4ec7-9aa2-8313f55e391e.png)
-
 [Use Case Diagram](https://app.diagrams.net/)
 
 ## UI Sketches
