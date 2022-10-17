@@ -6,12 +6,14 @@ Team Name: DIY (Donaldson Information for YouTube)
 * McKinley Padgett
 * Dissy Vargas
 ## Vision Statement
-We want to develop a system made to gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. Ideally, our system would use an API to gather information from various companies/keywords, it would then analyze the comments and mark it as positive or negative. With that information, our system would analyze and create visualizations (i.e. infographics) to showcase the results. 
+We want to develop a system made to gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. Ideally, our system would use an API to gather information from Youtube for various companies/keywords, it would then analyze the comments and mark it as positive or negative. With that information, our system would analyze and create visualizations (i.e. infographics) to showcase the results. 
 ## Feature List
-* Allow Donaldson Employees to input new companies/keywords to provide analysis
-* Show the recorded information through infographics 
+* Collect public user data from Youtube with Keywords
+* Perform data analysis on data with filters/ infographics
+** Further sort by powertrains/ comment sentiment rating, e.g.
+* Summarize key findings in an auto-generated report
 * Separate the information into categories (positive/negative)
-* Allow Donaldson to configure data 
+
 
 ## UML Use Case Diagram
 ![newSon drawio](https://user-images.githubusercontent.com/100322424/193341801-43820a1c-3d30-4ec7-9aa2-8313f55e391e.png)
