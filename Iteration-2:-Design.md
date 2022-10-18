@@ -74,7 +74,7 @@ How it Works:
 * **View** sends the formatted data to the **user** (donaldson)
 # UML Class diagram(s):
 
-![classDiagram drawio (1)](https://user-images.githubusercontent.com/16281716/196315859-7425016a-fb41-47f5-85d2-0a44e8b3c260.png)
+![classDiagram drawio (2)](https://user-images.githubusercontent.com/16281716/196316110-bd67edb1-6784-4801-aec2-d7aada5e0c7a.png)
 
 * The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
 * You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
