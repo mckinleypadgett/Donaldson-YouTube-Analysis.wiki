@@ -88,6 +88,9 @@ How it Works:
 * All members of the group need to be able to have the dev stack stood up on their own development platform.
 * Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 # Project Timeline:
+[Project Timeline](https://docs.google.com/spreadsheets/d/10k-NErMkcSa20JmWdKyPWexjr91gyEVVcaDZREsb7EQ/edit?usp=sharing)
+![Screenshot (24)](https://user-images.githubusercontent.com/100322424/196329832-8e761a7e-d809-4a69-83ee-bc7fac7132f1.png)
+
 * Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
 * Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
 # Submission
