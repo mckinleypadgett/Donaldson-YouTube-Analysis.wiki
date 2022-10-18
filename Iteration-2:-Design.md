@@ -42,7 +42,8 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 ![Sequence Diagram](https://user-images.githubusercontent.com/65459910/196313285-2452fcac-465e-4f55-92bb-5d6adf22fdf2.jpg)
 
 # Architecture: 
-Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+![Arch](https://user-images.githubusercontent.com/114169847/196313811-1dcdaaf5-470b-4c55-b6fe-7ebb37c54fa6.png)
+
 
 **Backend:**
 * Python
