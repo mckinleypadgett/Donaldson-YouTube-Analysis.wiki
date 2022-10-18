@@ -65,10 +65,13 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 * Seaborn library for Python
 * importlib.resources for Python
 
-Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
-* Include a picture of how your stack will appear in deployment if it is not standard.
-* Discuss which architectural design pattern(s) you are following in your design (if any, among MVC, layered, client-server, repository, pipe-filter, etc.).
-* List all proposed frameworks and libraries you plan to use including web server, database, helper libraries such as JSON helper libraries, Google maps, Facebook API, etc.
+How it Works:
+* **Controller** will filter by channel_id attribute and is directly interfaced with **user** (donaldson)
+* **Model** will determine if controller request is previously saved information (in **AWS** as file) or if the information is new (requests the **YouTube Database**)
+* * Raw data is received and Business Logic is executed (sentiment analysis conducted)
+* Business Logic data is sent to **View** where information will be formatted for user-readability
+* * Employs Panda Python library, JS, CSS and HTML
+* **View** sends the formatted data to the **user** (donaldson)
 # UML Class diagram(s):
 
 ![classDiagram drawio](https://user-images.githubusercontent.com/16281716/196309862-f0439d21-947e-40e1-bab4-68445e900dec.png)
