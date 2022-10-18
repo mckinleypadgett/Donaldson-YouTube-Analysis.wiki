@@ -45,7 +45,7 @@ Give your full technology stack as well as any other APIs/frameworks you plan on
 
 **Backend:**
 * Python
-* JSON
+
 
 **Frontend:**
 * HTML
@@ -61,6 +61,7 @@ Give your full technology stack as well as any other APIs/frameworks you plan on
 * Google API Client Library for Python
 * Pandas library for Python
 * Seaborn library for Python
+* importlib.resources for Python
 
 Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 * Include a picture of how your stack will appear in deployment if it is not standard.
