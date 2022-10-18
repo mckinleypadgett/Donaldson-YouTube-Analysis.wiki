@@ -16,11 +16,14 @@ We want to develop a system made to gather data and information from YouTube and
 
 # Feature List:
 Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
+
 ### Key Features
 1. Data Collection
    a. Use company list provided by Donaldson to create a list of YouTube channel ids for companies that have a YouTube channel 
 2. Analysis
+Use the collected information (YouTube comments, subscribers, general information about the company) 
 3. Report
+The reports will be in the form of infographics separating the information found. It will separate by companies, powertrains, positive/negative, and more categories. 
 ### If Time Permits
 
 # UML Use Case Diagram: 
@@ -29,7 +32,10 @@ Improved list the features from the previous iteration. Identify key features of
 Improved use case model from the previous iterations.
 
 # Key use-cases: 
-Improved list of key use cases from the previous iteration.
+* Report - A Donaldson client will be able to see reports of their inputted data. The report will be in the form of an infographic as seen in the UI sketches. 
+* Sentiment Analysis - This will be the actual analyzation of the data. The Donaldson client can choose to see either the company or powertrain analysis or both. 
+* Data Collection - This will be the list of companies/powertrains that they want our system to consider. 
+
 
 # Sequence Diagrams: 
 Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
