@@ -82,8 +82,6 @@ The initial implementation of the code tests some basic data collection from the
 [Project Timeline](https://docs.google.com/spreadsheets/d/10k-NErMkcSa20JmWdKyPWexjr91gyEVVcaDZREsb7EQ/edit?usp=sharing)
 ![Screenshot (24)](https://user-images.githubusercontent.com/100322424/196329832-8e761a7e-d809-4a69-83ee-bc7fac7132f1.png)
 
-* Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
-* Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
 # Submission
 1. In the Wiki pages of the repo, create a page named “Iteration 2 - Design”. Submit all requirements (above) in this page.
 1. Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
