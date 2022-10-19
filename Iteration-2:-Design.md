@@ -80,11 +80,9 @@ How it Works:
 * Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
 * Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
 # Initial code:
-* For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
-* If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
-* You are required to have at least something there, including a hundred (or more) lines of original code. Please add a sentence or two to the wiki under this heading describing your initial implementation.
-* All members of the group need to be able to have the dev stack stood up on their own development platform.
-* Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
+
+The initial implementation of the code tests some basic data collection from the YouTube API and displays it as a data frame. Knowing that this works, we will be gathering the rest of the channels to collect data from. There is an implementation in the main repository as well as in the prototype directory. 
+
 # Project Timeline:
 [Project Timeline](https://docs.google.com/spreadsheets/d/10k-NErMkcSa20JmWdKyPWexjr91gyEVVcaDZREsb7EQ/edit?usp=sharing)
 ![Screenshot (24)](https://user-images.githubusercontent.com/100322424/196329832-8e761a7e-d809-4a69-83ee-bc7fac7132f1.png)
