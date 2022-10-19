@@ -14,9 +14,6 @@ Your document needs to include all of the following components.
 # Vision Statement: 
 We want to develop a system made to gather data and information from YouTube and analyze it for the users’ sentiments based on requirements from Donaldson. Ideally, our system would use an API to gather information from YouTube for various companies/keywords, it would then analyze the comments and mark it as positive or negative. With that information, our system would analyze and create visualizations (i.e. infographics) to showcase the results.
 
-# Feature List:
-Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
-
 ### Key Features
 1. Data Collection
    a. Use company list provided by Donaldson to create a list of YouTube channel ids for companies that have a YouTube channel 
@@ -33,12 +30,12 @@ Improved use case model from the previous iterations.
 
 # Key use-cases: 
 * Report - A Donaldson client will be able to see reports of their inputted data. The report will be in the form of an infographic as seen in the UI sketches. 
-* Sentiment Analysis - This will be the actual analyzation of the data. The Donaldson client can choose to see either the company or powertrain analysis or both. 
+* Sentiment Analysis - This will be the actual analysis of the data. The Donaldson client can choose to see either the company or powertrain analysis or both. 
 * Data Collection - This will be the list of companies/powertrains that they want our system to consider. 
 
 
 # Sequence Diagrams: 
-Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
+Sequence diagram that shows the process of reading the queries and showing users the report.
 ![Sequence Diagram](https://user-images.githubusercontent.com/65459910/196313285-2452fcac-465e-4f55-92bb-5d6adf22fdf2.jpg)
 
 # Architecture: 
