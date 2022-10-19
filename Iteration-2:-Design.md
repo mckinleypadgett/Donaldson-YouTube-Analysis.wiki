@@ -74,11 +74,6 @@ How it Works:
 
 ![classDiagram drawio (2)](https://user-images.githubusercontent.com/16281716/196316110-bd67edb1-6784-4801-aec2-d7aada5e0c7a.png)
 
-* The goal here is to make an initial crack at what the data structures and actions/methods will be for your application.
-* You don't need the fanciest class diagrams but we do expect appropriate use of associations, including the multiplicity (0..n, 2, *, etc) and whole-part (diamond) annotations; use the proper arrow for inheritance; and, include fields not otherwise shown in the diagram as well as methods (no getters/setters, just meaty stuff) in the class box. Check this reference [design lecture notes](http://pl.cs.jhu.edu/oose/lectures/design.shtml#uml). Give examples and list the features of UML you need to use.
-* The diagram(s) should be reasonably complete in that associations and actions (aka methods) alluded to in the use-cases/storyboards should be shown in the diagram.
-* Keep the diagrams from becoming so big and the edges so tangled that it is not readable. An unreadable diagram is a useless diagram. For instance, don't include obvious stuff like getter/setter methods.
-* Consider diagramming each package/component separately so there are many small diagrams instead of one large diagram.
 # Initial code:
 
 The initial implementation of the code tests some basic data collection from the YouTube API and displays it as a data frame. Knowing that this works, we will be gathering the rest of the channels to collect data from. There is an implementation in the main repository as well as in the prototype directory. 
