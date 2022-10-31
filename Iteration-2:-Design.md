@@ -35,9 +35,8 @@ Improved use case model from the previous iterations.
 
 
 # Sequence Diagrams: 
-Sequence diagram that shows the process of reading the queries and showing users the report.
 
-![Sequence Diagram](https://user-images.githubusercontent.com/65459910/196313285-2452fcac-465e-4f55-92bb-5d6adf22fdf2.jpg)
+![Donaldson Sequence Diagram](https://user-images.githubusercontent.com/16281716/198915095-6d6b3981-f67b-4b22-be36-cbfd1ef388a5.png)
 
 # Architecture: 
 ![Arch](https://user-images.githubusercontent.com/114169847/196313811-1dcdaaf5-470b-4c55-b6fe-7ebb37c54fa6.png)
