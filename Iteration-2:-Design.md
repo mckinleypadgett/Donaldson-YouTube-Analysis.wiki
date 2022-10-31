@@ -72,7 +72,7 @@ How it Works:
 * **View** sends the formatted data to the **user** (donaldson)
 # UML Class diagram(s):
 
-![classDiagram drawio (2)](https://user-images.githubusercontent.com/16281716/196316110-bd67edb1-6784-4801-aec2-d7aada5e0c7a.png)
+![Donaldson Class Diagram](https://user-images.githubusercontent.com/16281716/198908767-13ee8570-57ed-46ad-b594-d342d9df9632.png)
 
 # Initial code:
 
