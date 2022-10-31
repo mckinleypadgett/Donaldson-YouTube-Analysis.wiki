@@ -79,19 +79,6 @@ The initial implementation of the code tests some basic data collection from the
 
 # Project Timeline:
 [Project Timeline](https://docs.google.com/spreadsheets/d/10k-NErMkcSa20JmWdKyPWexjr91gyEVVcaDZREsb7EQ/edit?usp=sharing)
-![Screenshot (24)](https://user-images.githubusercontent.com/100322424/196329832-8e761a7e-d809-4a69-83ee-bc7fac7132f1.png)
 
-# Submission
-1. In the Wiki pages of the repo, create a page named “Iteration 2 - Design”. Submit all requirements (above) in this page.
-1. Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
-1. You will need to make a well-organized and readable wiki.
-1. Use [draw.io](http://draw.io/) to draw UML Use Case Model and UML Class Diagrams, as well as Architecture.
-1. Print the wiki page as PDF and upload to BB.
-# Reading
-* [UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)
-* [UML Class Diagram by Ambler](http://agilemodeling.com/artifacts/classDiagram.htm)
-* [UML Use Case Diagram by Ambler](http://www.agilemodeling.com/artifacts/useCaseDiagram.htm)
-* [JHU lecture notes on requirements capture phase](http://pl.cs.jhu.edu/oose/lectures/requirements.shtml)
-* [UI/UX Sketching Techniques](https://uxdesign.cc/ui-ux-sketching-techniques-101-7e91d854ae3d)
-* [Guide to UI/UX Tools 2020](https://www.karimmuhtar.com/the-definitive-guide-to-different-ux-design-tools-in-2020/)
-* [Design Patterns Tutorial from SourceMaking](https://sourcemaking.com/design_patterns
+![Screenshot (25)](https://user-images.githubusercontent.com/100322424/198915455-93b9c51f-6750-4258-a6bf-a81323256daa.png)
+
