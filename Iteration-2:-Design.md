@@ -77,6 +77,7 @@ How it Works:
 # Initial code:
 
 The initial implementation of the code tests some basic data collection from the YouTube API and displays it as a data frame. Knowing that this works, we will be gathering the rest of the channels to collect data from. There is an implementation in the main repository as well as in the prototype directory. 
+[Initial code](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/youtubeData.py)
 
 # Project Timeline:
 [Project Timeline](https://docs.google.com/spreadsheets/d/10k-NErMkcSa20JmWdKyPWexjr91gyEVVcaDZREsb7EQ/edit?usp=sharing)
