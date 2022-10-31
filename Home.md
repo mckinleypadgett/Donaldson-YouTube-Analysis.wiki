@@ -1,12 +1,9 @@
 Welcome to the Donaldson-YouTube-Analysis wiki!
 
 # Team Members:
-[Minh Le](https://github.com/Rubee01)
-
-[Dissy Vargas](https://github.com/dvargas10)
-
-[Andrew DiFranco](https://github.com/andrewxdifranco)
-
+[Minh Le](https://github.com/Rubee01)\
+[Dissy Vargas](https://github.com/dvargas10)\
+[Andrew DiFranco](https://github.com/andrewxdifranco)\
 [McKinley Padgett](https://github.com/mckinleypadgett)
 
 # Iterations:
