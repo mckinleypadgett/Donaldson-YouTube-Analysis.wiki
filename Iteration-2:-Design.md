@@ -39,7 +39,8 @@ Improved use case model from the previous iterations.
 ![Donaldson Sequence Diagram](https://user-images.githubusercontent.com/16281716/198915095-6d6b3981-f67b-4b22-be36-cbfd1ef388a5.png)
 
 # Architecture: 
-![Arch](https://user-images.githubusercontent.com/114169847/196313811-1dcdaaf5-470b-4c55-b6fe-7ebb37c54fa6.png)
+![UpdatedArch drawio](https://user-images.githubusercontent.com/114169847/198927750-89550e72-d655-4478-9f9b-9cff49b50379.png)
+
 
 
 **Backend:**
