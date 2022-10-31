@@ -81,6 +81,7 @@ The initial implementation of the code tests some basic data collection from the
 
 # Project Timeline:
 [Project Timeline](https://docs.google.com/spreadsheets/d/10k-NErMkcSa20JmWdKyPWexjr91gyEVVcaDZREsb7EQ/edit?usp=sharing)
-![image](https://user-images.githubusercontent.com/100322424/198915856-b5047507-af08-47ab-b3fc-8fe9643ce89d.png)
+![Screenshot (27)](https://user-images.githubusercontent.com/100322424/198923738-3f1e67f9-589e-4cec-80f9-83eaa9e1921a.png)
+
 
 
