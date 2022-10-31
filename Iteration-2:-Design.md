@@ -52,12 +52,13 @@ Improved use case model from the previous iterations.
 * JavaScript
 
 **Database/Server:**
-* MySQL
+* sqlite3
 * AWS
 
 **APIs/Packages:**
 * YouTube Data API
 * Google API Client Library for Python
+* vaderSentiment for Python
 * Pandas library for Python
 * Seaborn library for Python
 * importlib.resources for Python
