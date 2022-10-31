@@ -68,7 +68,7 @@ How it Works:
 * **Controller** will filter by channel_id attribute and is directly interfaced with **user** (donaldson)
 * **Model** will determine if controller request is previously saved information (in **AWS** as file) or if the information is new (requests the **YouTube Database**)
 * * Raw data is received and Business Logic is executed (sentiment analysis conducted)
-* Business Logic data is sent to **View** where information will be formatted for user-readability
+* Business Logic sentiment is conducted and sent to **View** where information will be formatted for user-readability
 * * Employs Panda Python library, JS, CSS and HTML
 * **View** sends the formatted data to the **user** (donaldson)
 # UML Class diagram(s):
