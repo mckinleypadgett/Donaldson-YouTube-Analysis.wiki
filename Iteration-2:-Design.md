@@ -70,7 +70,7 @@ How it Works:
 * * Raw data is received and Business Logic is executed (sentiment analysis conducted)
 * Business Logic sentiment is conducted and sent to **View** where information will be formatted for user-readability
 * * Employs Panda Python library, JS, CSS and HTML
-* **View** sends the formatted data to the **user** (donaldson)
+* **View** sends the results of the sentiment analysis to the **user** (donaldson)
 # UML Class diagram(s):
 
 ![Donaldson Class Diagram](https://user-images.githubusercontent.com/16281716/198908767-13ee8570-57ed-46ad-b594-d342d9df9632.png)
@@ -81,12 +81,10 @@ The initial implementation of the code tests some basic data collection from the
 
 [Initial code](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/youtubeData.py)
 
-All the comments from some of the youtube channels we managed to pull for the prototype:
+All the comments from some of the YouTube channels we managed to pull for the prototype:
 
-[All comments](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_comments.csv)
-
-[All channel IDs](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_videos.csv)
-
+[All comments](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_comments.csv)\
+[All channel IDs](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_videos.csv)\
 [Channel Statistics](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/channel_stats.csv)
 
 # Project Timeline:
