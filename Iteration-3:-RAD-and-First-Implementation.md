@@ -1,43 +1,67 @@
 # Requirements Analysis Document (RAD)
 ## Introduction
-* Purpose of the system
-* Scope of the system
-* Objectives and success criteria of the project
-* Definitions, acronyms, and abbreviations
-* References
-* Overview
+1. Purpose of the system: 
+   - The purpose of our system is to create a system to provide sentiment analysis for Donaldson. Donaldson wants to see the general public sentiments to certain keywords. Our system specifically looks through YouTube comments. It grabs comments from videos that match the keywords provided by Donaldson and then analyzes whether those comments are positive/negative/or neutral. Using that information, it then creates a report to provide a visual for Donaldson to see. 
+2. Scope of the system
+   - The system will allow Donaldson to run sentiment analysis on different keywords. Our initial system will take the list of powertrains and companies they have provided us with, but they will be able to change the form and use the system with other values. It will run the analysis then the company will be able to see the report in a way that separates out the information. 
+3. Objectives and success criteria of the project
+   - Have a system that grabs all the necessary YouTube handles
+   - Look at all the keywords (powertrains and companies provided by Donaldson)
+   - Create a report for Donaldson using the information grabbed by our system 
+
+4. Definitions, acronyms, and abbreviations
+   - Sentiment Analysis: process of detecting positive or negative sentiment within a text (in our case YouTube comments) 
+   - Vader Analysis: The system we are using to run our sentiment analysis
+   - UI: User Interface
+   - Report: The visualization of data we will be giving to Donaldson
+5. References
+6. Overview
+   - Our system is meant to provide Donaldson with a way to provide sentiment analysis {ELEPHANT} 
 ## Current system
+Our current system uses a YouTube API to grab all the comments from YouTube. It does not currently run Vader analysis on all of the keywords, but is the next step we are working on. 
 ## Proposed system
-* Overview
-* Functional requirements
-* Non functional requirements
-Usability
-Reliability
-Performance
-Supportability
-Implementation
-Interface
-Packaging
-Legal
-System models
-Scenarios
-Use case model
-Object model
-Dynamic model
-User interface—navigational paths and screen mock-ups
-Glossary
-References:
-[Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)
-[Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)
-[Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)
-[Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)
-[User Flow Tools and Templates](https://www.mockplus.com/blog/post/user-flow-tools)
-Example: [Online (mobile) Shop](https://overflow.io/s/JFYWDY?node=ea0b2b6b)
-First Implementation
-Give a summary of code developed for the first implementation. List the developed code structure (with subsystems), the names of the programs, and their functionality briefly explained (with links to the related program code on GitHub).
-Submission
-In the Wiki pages of the repo, create a page named “Iteration 3 - RAD and First Implementation”. Submit all requirements (above) in this page.
-Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md.
-You will need to make a well-organized and readable wiki page.
-Use [draw.io](http://draw.io/) to draw UML Use Case Model, UML Class Diagrams (domain model) and Architecture, UML Sequence Diagram(s), UML State Chart Diagram(s).
-Print the wiki page as PDF and upload to BB.
+1. Overview
+   - We are grabbing YouTube comments, then running them 
+ 
+
+1. Functional requirements
+   - Grab YouTube comments
+   - Analyze comments, using Vader analysis 
+   - Once the information is separated 
+   - Graph out the analyzation 
+   - User Interface: Having this interface will make it easier for Donaldson to interact with our system
+
+1. Non functional requirements
+   - Usability
+   - Reliability
+   - Performance
+   - Supportability
+   - Implementation
+   - Interface
+   - Packaging
+   - Legal
+1. System models
+   - Scenarios
+   - Use case model
+   - ![RealUML3](https://user-images.githubusercontent.com/114169847/196304734-2e4bc84f-5de1-4b37-a8c2-e4c79fd25357.png)
+   - Object model
+   - Dynamic model
+   - User interface—navigational paths and screen mock-ups
+1. Glossary
+
+
+_References:_
+_[Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)_
+_[Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)_
+_[Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)_
+_[Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)_
+_[User Flow Tools and Templates](https://www.mockplus.com/blog/post/user-flow-tools)_
+_Example: [Online (mobile) Shop](https://overflow.io/s/JFYWDY?node=ea0b2b6b)_
+_First Implementation_
+_Give a summary of code developed for the first implementation. List the developed code structure (with subsystems), the names of the programs, and their functionality briefly explained (with links to the related program code on GitHub)._
+_Submission_
+_In the Wiki pages of the repo, create a page named “Iteration 3 - RAD and First Implementation”. Submit all requirements (above) in this page._
+_Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md._
+_You will need to make a well-organized and readable wiki page._
+_Use [draw.io](http://draw.io/) to draw UML Use Case Model, UML Class Diagrams (domain model) and Architecture, UML Sequence Diagram(s), UML State Chart Diagram(s)._
+_Print the wiki page as PDF and upload to BB._
