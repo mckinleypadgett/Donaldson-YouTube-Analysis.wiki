@@ -18,7 +18,7 @@
 6. Overview
    - Our system is meant to provide Donaldson with a way to provide sentiment analysis {ELEPHANT} 
 ## Current system
-Our current system uses a YouTube API to grab all the comments from YouTube. It does not currently run Vader analysis on all of the keywords, but is the next step we are working on. 
+There is no current system.
 ## Proposed system
 1. Overview
    - We are grabbing YouTube comments, then running them 
