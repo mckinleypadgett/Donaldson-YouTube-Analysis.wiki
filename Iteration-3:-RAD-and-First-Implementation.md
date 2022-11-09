@@ -27,7 +27,7 @@ There is no current system.
 1. Functional requirements
    - Grab YouTube comments
    - Analyze comments, using Vader analysis 
-   - Once the information is separated 
+   - Once the information is cleaned and separated, it should be put into categories for analyzation.
    - Graph out the analyzation 
    - User Interface: Having this interface will make it easier for Donaldson to interact with our system
 
