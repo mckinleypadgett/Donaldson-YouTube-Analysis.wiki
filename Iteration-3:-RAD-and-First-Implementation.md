@@ -20,6 +20,7 @@
    - vaderSentiment: https://github.com/cjhutto/vaderSentiment
    - API Tools: https://developers.google.com/youtube/v3
    - MySQL Python Connector: https://www.mysqltutorial.org/python-mysql/
+   - Donaldson: https://www.donaldson.com/en-us/
 ## Current system
 There is no current system for this at Donaldson as far as we are aware.
 ## Proposed system
