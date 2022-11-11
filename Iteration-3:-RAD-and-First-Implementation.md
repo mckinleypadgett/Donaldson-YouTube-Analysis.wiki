@@ -31,7 +31,6 @@ There is no current system.
    - Analyze comments, using Vader analysis 
    - Once the information is cleaned and separated, it should be put into categories for analyzation.
    - Graph out the analyzation 
-   - User Interface: Having this interface will make it easier for Donaldson to interact with our system
 
 1. Non functional requirements
    - Usability: The product is created to provide YouTube sentiment analysis specifically from Donaldson. This application can help them decide what type of powertrains is setting the trend in the world by analyzing their client's and their audiences' YouTube videos and comments.
@@ -57,7 +56,10 @@ There is no current system.
    - **User interface—navigational paths and screen mock-ups**
 ![UISketches](https://user-images.githubusercontent.com/100322424/193494907-3bd1feb5-2d6f-4602-8836-3ec871b1cf6f.png)
 
-1. Glossary
+## Glossary
+   - Sentiment Analysis: This is what Donaldson is asking us to do. Sentiment analysis (at least with Vader) is assigning a value to each comment that defines if it's positive, neutral, or negative depending on the words used within that comment. 
+   
+Refer to Definitions, acronyms, and abbreviations
 
 
 _References:_
