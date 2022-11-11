@@ -61,6 +61,16 @@ There is no current system.
    
 Refer to Definitions, acronyms, and abbreviations
 
+### First Implementation
+Give a summary of code developed for the first implementation. List the developed code structure (with subsystems), the names of the programs, and their functionality briefly explained (with links to the related program code on GitHub).
+
+[https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_comments.csv](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_comments.csv)
+
+[https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/youtubeData.py](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/youtubeData.py)
+
+[https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/Sentiment.py](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/Sentiment.py)
+
+
 
 _References:_
 _[Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)_
@@ -69,8 +79,6 @@ _[Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/
 _[Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)_
 _[User Flow Tools and Templates](https://www.mockplus.com/blog/post/user-flow-tools)_
 _Example: [Online (mobile) Shop](https://overflow.io/s/JFYWDY?node=ea0b2b6b)_
-_First Implementation_
-_Give a summary of code developed for the first implementation. List the developed code structure (with subsystems), the names of the programs, and their functionality briefly explained (with links to the related program code on GitHub)._
 _Submission_
 _In the Wiki pages of the repo, create a page named “Iteration 3 - RAD and First Implementation”. Submit all requirements (above) in this page._
 _Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md._
