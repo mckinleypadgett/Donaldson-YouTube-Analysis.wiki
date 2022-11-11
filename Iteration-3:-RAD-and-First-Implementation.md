@@ -61,14 +61,27 @@ There is no current system.
    - Sentiment Analysis: This is what Donaldson is asking us to do. Sentiment analysis (at least with Vader) is assigning a value to each comment that defines if it's positive, neutral, or negative depending on the words used within that comment. 
    - VADER(Valence Aware Dictionary and sEntiment Reasoner): VADER is usually used for sentiments in social media such as YouTube, Twitter, Facebook, and more. It's a lexicon and rule-based sentiment analysis tool. Essentially what VADER looks at the words within the comment and determines if it has a positive/negative sentiment to it. It can be used to determine an audience's general attitude towards a topic. 
 
-### First Implementation
+## First Implementation
 Give a summary of code developed for the first implementation. List the developed code structure (with subsystems), the names of the programs, and their functionality briefly explained (with links to the related program code on GitHub).
 
-[https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_comments.csv](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_comments.csv)
+#### Sample Data 
+We have gathered sample data from a few of the companies' YouTube channels. It includes statistics from the channels themselves, all videos for a particular channel and comments made on those videos. They are linked below. 
 
-[https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/youtubeData.py](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/youtubeData.py)
+[Video Comments](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_comments.csv) \
+[Video ID Data](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/all_videos.csv)\
+[Channel Statistics](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/channel_stats.csv)
 
-[https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/Sentiment.py](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/Sentiment.py)
+#### Data collection from YouTube API
+[youtubeData.py](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/youtubeData.py) includes functions to get YouTube channel statistics to include:
+* Channel name
+* Subscribers
+* Number of videos
+* Number of total views
+
+It also allows us to get the names and ids of all videos from a specific channel and to gather the comments made on each of those videos
+
+#### Sentiment Analysis
+[Sentiment.py](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/Sentiment.py) is the portion of our code that takes the comments from each video and feeds it through the Vader Sentiment Analyzer. It also includes a formula developed by our team to add a weight to each comment to include the baseline Vader sentiment along with the number of likes a comment receives (to be interpreted as support for that comment).
 
 
 
