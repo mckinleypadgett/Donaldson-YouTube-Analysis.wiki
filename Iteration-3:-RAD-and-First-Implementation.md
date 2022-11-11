@@ -1,6 +1,6 @@
-```````````
+
 ***
-```````````# Requirements Analysis Document (RAD)
+ # Requirements Analysis Document (RAD)
 ## Introduction
 1. Purpose of the system: 
    - The purpose of our system is to create a system to provide sentiment analysis for Donaldson. Donaldson wants to see the general public sentiments to certain keywords. Our system specifically looks through YouTube comments. It grabs comments from videos that match the keywords provided by Donaldson and then analyzes whether those comments are positive/negative/or neutral. Using that information, it then creates a report to provide a visual for Donaldson to see. 
