@@ -36,10 +36,10 @@ There is no current system.
    - User Interface: Having this interface will make it easier for Donaldson to interact with our system
 
 1. Non functional requirements
-   - Usability: The product is created to provide Youtube sentiment analysis specifically from Donaldson. This application can help them decide what type of powertrains is setting the trend in the world by analyzing their clients and their audiences' Youtube comments.
+   - Usability: The product is created to provide Youtube sentiment analysis specifically from Donaldson. This application can help them decide what type of powertrains is setting the trend in the world by analyzing their client's and their audiences' Youtube videos and comments.
    - Reliability: The data will be saved in the database so that it can be editable.
    - Performance
-   - Supportability
+   - Supportability: Most of the machines that run Windows, Mac, and probably Linux are capable of running our applications. Our packages (Python, Panda, MySQL) are mainly developed in Windows.
    - Implementation
    - Interface
    - Packaging
