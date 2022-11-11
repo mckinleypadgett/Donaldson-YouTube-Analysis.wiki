@@ -43,7 +43,7 @@ There is no current system.
    - Implementation
    - Interface
    - Packaging
-   - **Legal**: Although all data used is publicly available information, we must store it utilize it within ethical and legal guidelines. Furthermore, this data will be retrieved and analyzed through a suite of tools created by other developers. Credit must be cited accordingly when appropriate to avoid any copywrite infringement/ misplaced credit.
+   - Legal: Although all data used is publicly available information, we must store it utilize it within ethical and legal guidelines. Furthermore, this data will be retrieved and analyzed through a suite of tools created by other developers. Credit must be cited accordingly when appropriate to avoid any copywrite infringement/ misplaced credit.
 
 1. System Models
    - Use Case Model
