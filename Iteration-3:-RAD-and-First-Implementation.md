@@ -43,7 +43,7 @@ There is no current system.
    - Interface
    - Packaging
    - Legal
-1. System models
+1. System Models
    - **Use case mode**l
 ![RealUML3](https://user-images.githubusercontent.com/114169847/196304734-2e4bc84f-5de1-4b37-a8c2-e4c79fd25357.png)
    - **Object model**
