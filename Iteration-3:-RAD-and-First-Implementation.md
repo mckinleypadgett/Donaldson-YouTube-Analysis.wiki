@@ -52,7 +52,8 @@ There is no current system.
 ![UpdatedArch drawio](https://user-images.githubusercontent.com/114169847/198927750-89550e72-d655-4478-9f9b-9cff49b50379.png)
    - **Architecture**
 ![Donaldson Class Diagram](https://user-images.githubusercontent.com/16281716/198908767-13ee8570-57ed-46ad-b594-d342d9df9632.png)
-   - User interface—navigational paths and screen mock-ups
+   - **User interface—navigational paths and screen mock-ups**
+![UISketches](https://user-images.githubusercontent.com/100322424/193494907-3bd1feb5-2d6f-4602-8836-3ec871b1cf6f.png)
 
 1. Glossary
 
