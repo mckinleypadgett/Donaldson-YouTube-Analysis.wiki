@@ -35,8 +35,8 @@ There is no current system.
    - User Interface: Having this interface will make it easier for Donaldson to interact with our system
 
 1. Non functional requirements
-   - Usability
-   - Reliability
+   - Usability: The product is created to provide Youtube sentiment analysis specifically from Donaldson. This application can help them decide what type of powertrains is setting the trend in the world by analyzing their clients and their audiences' Youtube comments.
+   - Reliability: The data will be saved in the database so that it can be editable.
    - Performance
    - Supportability
    - Implementation
