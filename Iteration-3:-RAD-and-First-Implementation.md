@@ -15,6 +15,9 @@
    - UI: User Interface
    - Report: The visualization of data we will be giving to Donaldson
 5. References
+   - vaderSentiment: https://github.com/cjhutto/vaderSentiment
+   - API Tools: https://developers.google.com/youtube/v3
+   - MySQL Python Connector: https://www.mysqltutorial.org/python-mysql/
 6. Overview
    - Our system is meant to provide Donaldson with a way to provide sentiment analysis {ELEPHANT} 
 ## Current system
