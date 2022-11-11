@@ -57,9 +57,9 @@ There is no current system.
 ![UISketches](https://user-images.githubusercontent.com/100322424/193494907-3bd1feb5-2d6f-4602-8836-3ec871b1cf6f.png)
 
 ## Glossary
-   - YouTube API: The YouTube API is what we use to incorporate functions used on the YouTube website onto our software. The API is what allows us to request information from YouTube and pull it so that we can run VADER analysis on it. 
+   - YouTube API(Application Programming Interface): The YouTube API is what we use to incorporate functions used on the YouTube website onto our software. The API is what allows us to request information from YouTube and pull it so that we can run VADER analysis on it. 
    - Sentiment Analysis: This is what Donaldson is asking us to do. Sentiment analysis (at least with Vader) is assigning a value to each comment that defines if it's positive, neutral, or negative depending on the words used within that comment. 
-   - VADER: VADER is usually used for sentiments in social media such as YouTube, Twitter, Facebook, and more. It's a lexicon and rule-based sentiment analysis tool. Essentially what VADER looks at the words within the comment and determines if it has a positive/negative sentiment to it. It can be used to determine an audience's general attitude towards a topic. 
+   - VADER(Valence Aware Dictionary and sEntiment Reasoner): VADER is usually used for sentiments in social media such as YouTube, Twitter, Facebook, and more. It's a lexicon and rule-based sentiment analysis tool. Essentially what VADER looks at the words within the comment and determines if it has a positive/negative sentiment to it. It can be used to determine an audience's general attitude towards a topic. 
 
 ### First Implementation
 Give a summary of code developed for the first implementation. List the developed code structure (with subsystems), the names of the programs, and their functionality briefly explained (with links to the related program code on GitHub).
