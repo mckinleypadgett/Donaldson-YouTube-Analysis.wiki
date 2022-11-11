@@ -48,6 +48,7 @@ There is no current system.
    - Use case model
    - ![RealUML3](https://user-images.githubusercontent.com/114169847/196304734-2e4bc84f-5de1-4b37-a8c2-e4c79fd25357.png)
    - Object model
+![Donaldson Sequence Diagram](https://user-images.githubusercontent.com/16281716/198915095-6d6b3981-f67b-4b22-be36-cbfd1ef388a5.png)
    - Dynamic model
    - User interface—navigational paths and screen mock-ups
 
