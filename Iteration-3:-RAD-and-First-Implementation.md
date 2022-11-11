@@ -18,13 +18,12 @@
    - vaderSentiment: https://github.com/cjhutto/vaderSentiment
    - API Tools: https://developers.google.com/youtube/v3
    - MySQL Python Connector: https://www.mysqltutorial.org/python-mysql/
-6. Overview
-   - Our system is meant to provide Donaldson with a way to provide sentiment analysis {ELEPHANT} 
 ## Current system
 There is no current system.
 ## Proposed system
 1. Overview
-   - We are grabbing YouTube comments, then running them 
+    - Our system is meant to provide Donaldson with a way to provide sentiment analysis. We will pull YouTube comments from YouTube. Our system grabs the comment, the author name, the replies, likes, the title of the video, and the date posted. It will then use Vader to conduct sentiment analysis. It will put the comments into categories like positive/negative/neutral. Then the other information we gathered for it will be posted alongside to provide more context behind the context. As of now this is all that our system is doing. 
+ 
  
 
 1. Functional requirements
