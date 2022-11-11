@@ -50,6 +50,7 @@ There is no current system.
    - Object model
 ![Donaldson Sequence Diagram](https://user-images.githubusercontent.com/16281716/198915095-6d6b3981-f67b-4b22-be36-cbfd1ef388a5.png)
    - Dynamic model
+![UpdatedArch drawio](https://user-images.githubusercontent.com/114169847/198927750-89550e72-d655-4478-9f9b-9cff49b50379.png)
    - User interface—navigational paths and screen mock-ups
 
 1. Glossary
