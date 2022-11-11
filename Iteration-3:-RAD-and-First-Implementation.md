@@ -26,8 +26,6 @@ There is no current system.
 1. Overview
     - Our system is meant to provide Donaldson with a way to provide sentiment analysis. We will pull YouTube comments from YouTube. Our system grabs the comment, the author name, the replies, likes, the title of the video, and the date posted. It will then use Vader to conduct sentiment analysis. It will put the comments into categories like positive/negative/neutral. Then the other information we gathered for it will be posted alongside to provide more context behind the context. As of now this is all that our system is doing. 
  
- 
-
 1. Functional requirements
    - Grab YouTube comments
    - Analyze comments, using Vader analysis 
@@ -36,13 +34,13 @@ There is no current system.
    - User Interface: Having this interface will make it easier for Donaldson to interact with our system
 
 1. Non functional requirements
-   - Usability: The product is created to provide Youtube sentiment analysis specifically from Donaldson. This application can help them decide what type of powertrains is setting the trend in the world by analyzing their client's and their audiences' Youtube videos and comments.
+   - Usability: The product is created to provide YouTube sentiment analysis specifically from Donaldson. This application can help them decide what type of powertrains is setting the trend in the world by analyzing their client's and their audiences' YouTube videos and comments.
    - Reliability: The data will be saved in the database so that it can be editable.
    - Performance: As far as we've been told Donaldson is only concerned with the report our system will run. They did not set any performance requirements. They are more concerned with what the report includes. It appear they want to see the type of information we are grabbing when they run the report
    - Supportability: Most of the machines that run Windows, Mac, and probably Linux are capable of running our applications. Our packages (Python, Panda, MySQL) are mainly developed in Windows.
    - Implementation: So far we've used a YouTube API and Vader. Our software is built to be run on a laptop or desktop device. It can handle the current number keywords and powertrains given to us by Donaldson, but we have not attempted to run it using larger sizes. 
    - Interface:  Donaldson did not request an interface. We plan to build a simple one (if time allows) so that Donaldson employees are more easily able to use our software to run reports. We are unsure if they are going to be using the reports more than once or simply want the information once. They could easily choose not to use the interface and instead run the code itself. It should be relatively easy to understand after we add the data visualization portion. 
-   - Packaging
+   - Packaging: There are certain packages that have to be installed so that our code can run. We could explain this in a user manual or by prefacing it in a comment in our code when it's delivered to Donaldson. 
    - Legal: Although all data used is publicly available information, we must store it utilize it within ethical and legal guidelines. Furthermore, this data will be retrieved and analyzed through a suite of tools created by other developers. Credit must be cited accordingly when appropriate to avoid any copywrite infringement/ misplaced credit.
 
 1. System Models
