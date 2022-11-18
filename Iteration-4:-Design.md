@@ -42,6 +42,8 @@ Explain the existing system (if you do not have, skip).
    - Hardware/software mapping
      - A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
    - Persistent data management
+![EntityRelationship drawio](https://user-images.githubusercontent.com/100322424/202779972-c7bb5cf7-d878-4739-a2ba-deb8f995eeb3.png)
+
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
    - Access control and security
      - We are currently not accounting for access control and security. One potential issue that could arise from this is unauthorized people having access to the database. This could be accounted for by implementing a username and password function, but Donaldson has not specifically requested this option be added. This could be because they are planning on integrating the software into their own system, which would already have certain access control and security features.  
