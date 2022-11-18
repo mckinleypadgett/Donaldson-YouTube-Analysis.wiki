@@ -14,10 +14,21 @@ The audience for the SDD includes the software architect and lead members (liais
    - Make sure that your design and implementation are synced.
 ## System Design Document (SDD)
 1. Introduction
-   - Purpose of the system
-   - Design goals
+   - Purpose of the system: The purpose of our system is to create a system to provide sentiment analysis on specific powertrains and companies for the Donaldson company. Donaldson wants to see the general public sentiments to certain keywords. Our system specifically looks through YouTube comments. It grabs comments from videos that match the keywords provided by Donaldson and then analyzes whether those comments learn more towards positive/negative/or neutral. Using that information, it then creates a report to provide a visual for Donaldson to see. 
+   - Design goals: 
+     - Successfully grab all the YouTube handles for different companies 
+     - Grab all the appropriate comments with relevant keywords
+     - Record the instances of those comments in a database 
+     - Run VADER sentiment analysis on the comments within the database
+     - Create a report using the comments + sentiment analysis results found 
    - Definitions, acronyms, and abbreviations
+     - Sentiment Analysis: process of detecting positive or negative sentiment within a text (in our case YouTube comments) 
+     - Vader Analysis: The system we are using to run our sentiment analysis
+     - Report: The visualization of data we will be giving to Donaldson
    - References
+     - API Tools: https://developers.google.com/youtube/v3
+     - MySQL Python Connector: https://www.mysqltutorial.org/python-mysql/
+     - Donaldson: https://www.donaldson.com/en-us/
    - Overview
 1. Current software architecture
 Explain the existing system (if you do not have, skip).
