@@ -2,45 +2,43 @@ The results of the system design process are recorded in the System Design Docum
 
 Note that the SDD is a "live" document that should be incrementally expanded and refined during review cycles.
 
-Audience
+**Audience**
 
 The audience for the SDD includes the software architect and lead members (liaisons) from each subsystem development team.
 
-To do:
-Complete Software Design Ddocument (SDD) (below) and submit a PDF copy to Blackboard,
-Continue implementation,
-Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution. These will be graded according to individual team members' activity and participation.
-Update wiki pages for requirement and design changes during development.
-Make sure that your design and implementation are synced.
-System Design Document (SDD)
-Introduction
-Purpose of the system
-Design goals
-Definitions, acronyms, and abbreviations
-References
-Overview
-Current software architecture
+## To do:
+1. Complete Software Design Ddocument (SDD) (below) and submit a PDF copy to Blackboard,
+1. Continue implementation,
+   - Actively use GitHub for (a) source code development, (b) project management, (c) issue resolution. These will be graded according to individual team members' activity and participation.
+   - Update wiki pages for requirement and design changes during development.
+   - Make sure that your design and implementation are synced.
+## System Design Document (SDD)
+1. Introduction
+   - Purpose of the system
+   - Design goals
+   - Definitions, acronyms, and abbreviations
+   - References
+   - Overview
+1. Current software architecture
 Explain the existing system (if you do not have, skip).
-Proposed software architecture
-Overview
-Subsystem decomposition
+1. Proposed software architecture
+   - Overview
+   - Subsystem decomposition
 A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
-Hardware/software mapping
+   - Hardware/software mapping
 A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
-Persistent data management
+   - Persistent data management
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
-Access control and security
+   - Access control and security
 Access matrix, which users access which parts of the software.
-Global software control
+   - Global software control
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
-Boundary conditions
+   - Boundary conditions
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
-Subsystem services
+1. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
-Glossary
-Appendix. Project Plan
-
-Project tasks (product backlog) and time needed to implement with a deadline.
-Reference.
-
-[SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
+**Glossary**
+**Appendix. Project Plan**
+  - Project tasks (product backlog) and time needed to implement with a deadline.
+1. Reference.
+   - [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
