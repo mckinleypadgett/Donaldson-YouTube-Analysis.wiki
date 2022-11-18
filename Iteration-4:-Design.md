@@ -30,6 +30,7 @@ The audience for the SDD includes the software architect and lead members (liais
      - MySQL Python Connector: https://www.mysqltutorial.org/python-mysql/
      - Donaldson: https://www.donaldson.com/en-us/
    - Overview
+     - Donaldson wants to get a summary about how the general public feel about products they are considering. They want to check out various social media sites for any mention about keywords. 
 1. Current software architecture
 Explain the existing system (if you do not have, skip).
 1. Proposed software architecture
@@ -49,7 +50,15 @@ List and describe the boundary conditions: startup, shutdown, and error behavior
 1. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 **Glossary**
+  - Powertrain: Technically speaking, a powertrain is an assembly of components that push vehicles. More relevantly, we have been given a list of powertrains to look at by Donaldson. They want to look at these specific items as it relates back to what they're currently working on. 
+  - Companies: Anytime companies are mentioned, we are referring to the list of companies that Donaldson gave to use as keywords. 
+  - YouTube API(Application Programming Interface): The YouTube API is what we use to incorporate functions used on the YouTube website onto our software. The API is what allows us to request information from YouTube and pull it so that we can run VADER analysis on it. 
+   - Sentiment Analysis: This is what Donaldson is asking us to do. Sentiment analysis (at least with Vader) is assigning a value to each comment that defines if it's positive, neutral, or negative depending on the words used within that comment. 
+   - VADER(Valence Aware Dictionary and sEntiment Reasoner): VADER is usually used for sentiments in social media such as YouTube, Twitter, Facebook, and more. It's a lexicon and rule-based sentiment analysis tool. Essentially what VADER looks at the words within the comment and determines if it has a positive/negative sentiment to it. It can be used to determine an audience's general attitude towards a topic. 
 **Appendix. Project Plan**
-  - Project tasks (product backlog) and time needed to implement with a deadline.
+  - As of now we have a limited amount of time before the project delivery date. We've had to reevaluate priorities and fix our working dynamic. For now, we've decided to split up the work based on three objectives. 
+    - Database: Originally, we were using .csv files for all of our information. We decided using a database may be the more efficient option for storing all of the information we gathered. 
+    - Sentiment Analysis: {ELEPHANT} 
+    - Data Visualization: {ELEPHANT} 
 1. Reference.
    - [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
