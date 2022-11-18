@@ -3,8 +3,7 @@ The results of the system design process are recorded in the System Design Docum
 Note that the SDD is a "live" document that should be incrementally expanded and refined during review cycles.
 
 **Audience**
-
-The audience for the SDD includes the software architect and lead members (liaisons) from each subsystem development team.
+  - Team Members: Andrew DiFranco, Minh Le, Mick Padgett, Dissy Vargas
 
 ## To do:
 1. Complete Software Design Ddocument (SDD) (below) and submit a PDF copy to Blackboard,
@@ -14,7 +13,8 @@ The audience for the SDD includes the software architect and lead members (liais
    - Make sure that your design and implementation are synced.
 ## System Design Document (SDD)
 1. Introduction
-   - Purpose of the system: The purpose of our system is to create a system to provide sentiment analysis on specific powertrains and companies for the Donaldson company. Donaldson wants to see the general public sentiments to certain keywords. Our system specifically looks through YouTube comments. It grabs comments from videos that match the keywords provided by Donaldson and then analyzes whether those comments learn more towards positive/negative/or neutral. Using that information, it then creates a report to provide a visual for Donaldson to see. 
+   - Purpose of the system
+     - The purpose of our system is to create a system to provide sentiment analysis on specific powertrains and companies for the Donaldson company. Donaldson wants to see the general public sentiments to certain keywords. Our system specifically looks through YouTube comments. It grabs comments from videos that match the keywords provided by Donaldson and then analyzes whether those comments learn more towards positive/negative/or neutral. Using that information, it then creates a report to provide a visual for Donaldson to see. 
    - Design goals: 
      - Successfully grab all the YouTube handles for different companies 
      - Grab all the appropriate comments with relevant keywords
@@ -30,7 +30,7 @@ The audience for the SDD includes the software architect and lead members (liais
      - MySQL Python Connector: https://www.mysqltutorial.org/python-mysql/
      - Donaldson: https://www.donaldson.com/en-us/
    - Overview
-     - Donaldson wants to get a summary about how the general public feel about products they are considering. They want to check out various social media sites for any mention about keywords. 
+     - Donaldson wants to get a summary about how the general public feel about products they are considering. They want to check out various social media sites for any mention about keywords. Our software will be looking specifically at YouTube comments. Donaldson has provided a list of companies and powertrains that they want us to analyze. We are using a YouTube API to find and pull the appropriate comments, then using VADER to run sentiment analysis, and tying it together with data visualization. 
 1. Current software architecture
 Explain the existing system (if you do not have, skip).
 1. Proposed software architecture
@@ -42,10 +42,11 @@ A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-
    - Persistent data management
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
    - Access control and security
-Access matrix, which users access which parts of the software.
+     - We are currently not accounting for access control and security. One potential issue that could arise from this is unauthorized people having access to the database. This could be accounted for by implementing a username and password function, but Donaldson has not specifically requested this option be added. This could be because they are planning on integrating the software into their own system, which would already have certain access control and security features.  
    - Global software control
-Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
+     - This software is not meant for the general public. This is software built specifically to meet the requirements requested by the Donaldson company. No one should be able to edit or even run the program unless it has been distributed by the company, but due to the fact that we are not implementing any security controls other people could access the database information if the software is given out. Requests are immediately sent out when run by our software. We do not offer the ability to configure the data provided, but it could be changed by editing the code. 
    - Boundary conditions
+     - To start off with, the program does not automatically update. An employee will have to run the data, then our software will grab the latest information and perform the aforementioned tasks. Startup is easy, as it only requires the necessary packages and code to be able to be run, which we will provide when we deliver our project. As for shutdown, the system will stop running after it has gone through the analysis and the report. {ELEPHANT: error behavior } 
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
 1. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
