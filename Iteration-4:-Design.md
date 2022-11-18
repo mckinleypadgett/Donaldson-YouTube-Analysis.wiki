@@ -51,10 +51,11 @@ Explain the existing system (if you do not have, skip).
    - Global software control
      - This software is not meant for the general public. This is software built specifically to meet the requirements requested by the Donaldson company. No one should be able to edit or even run the program unless it has been distributed by the company, but due to the fact that we are not implementing any security controls other people could access the database information if the software is given out. Requests are immediately sent out when run by our software. We do not offer the ability to configure the data provided, but it could be changed by editing the code. 
    - Boundary conditions
-     - To start off with, the program does not automatically update. An employee will have to run the data, then our software will grab the latest information and perform the aforementioned tasks. Startup is easy, as it only requires the necessary packages and code to be able to be run, which we will provide when we deliver our project. As for shutdown, the system will stop running after it has gone through the analysis and the report. {ELEPHANT: error behavior } 
-List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
+     - To start off with, the program does not automatically update. An employee will have to run the data, then our software will grab the latest information and perform the aforementioned tasks. Startup is easy, as it only requires the necessary packages and code to be able to be run, which we will provide when we deliver our project. As for shutdown, the system will stop running after it has gone through the analysis and the report. Some error behavior can be found in cases where companies may not have a YouTube handle, there are multiple YouTube channels with similar names, or other cases where it may incorrectly grab the handle. 
+
 1. Subsystem services
-UML Class Diagram for each subsystem in 3.ii
+   - UML Class Diagram for each subsystem in 3.ii
+   - ![RealUML3](https://user-images.githubusercontent.com/114169847/196304734-2e4bc84f-5de1-4b37-a8c2-e4c79fd25357.png)
 
 **Glossary**
   - Powertrain: Technically speaking, a powertrain is an assembly of components that push vehicles. More relevantly, we have been given a list of powertrains to look at by Donaldson. They want to look at these specific items as it relates back to what they're currently working on. 
@@ -68,5 +69,6 @@ UML Class Diagram for each subsystem in 3.ii
     - Database: Originally, we were using .csv files for all of our information. We decided using a database may be the more efficient option for storing all of the information we gathered. 
     - Sentiment Analysis: Our sentiment analysis is currently only working with a portion of the keywords needed. This needs to be updated to work on all the data we have collected. 
     - Data Visualization: This is the final step of our project. Once all the information has been analyzed, we then need to run a report to provide a visual. It would show aspects of our information such as the frequency of keywords, the positive/negative frequency of words, and more relevant information on the keywords. 
+  - **Updated Project Timeline:** https://docs.google.com/spreadsheets/d/10k-NErMkcSa20JmWdKyPWexjr91gyEVVcaDZREsb7EQ/edit#gid=0
 1. Reference.
    - [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
