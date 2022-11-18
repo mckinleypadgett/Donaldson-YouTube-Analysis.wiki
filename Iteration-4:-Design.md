@@ -40,6 +40,8 @@ Explain the existing system (if you do not have, skip).
      - ![UMLDeploy drawio](https://user-images.githubusercontent.com/100322424/202769116-74547773-5a87-42a7-8c56-a7ac17f73457.png)
    - Hardware/software mapping
      - A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
+![deployDi drawio](https://user-images.githubusercontent.com/100322424/202799955-c407999c-0adc-4848-a98d-18a960d020c7.png)
+
    - Persistent data management
      - A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
 ![EntityRelationship drawio](https://user-images.githubusercontent.com/100322424/202779972-c7bb5cf7-d878-4739-a2ba-deb8f995eeb3.png)
