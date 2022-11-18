@@ -36,9 +36,11 @@ Explain the existing system (if you do not have, skip).
 1. Proposed software architecture
    - Overview
    - Subsystem decomposition
-A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
+     - A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
+![UMLDeploy drawio](https://user-images.githubusercontent.com/100322424/202769116-74547773-5a87-42a7-8c56-a7ac17f73457.png)
+
    - Hardware/software mapping
-A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
+     - A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
    - Persistent data management
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
    - Access control and security
