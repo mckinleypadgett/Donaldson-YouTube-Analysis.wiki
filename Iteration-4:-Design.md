@@ -58,7 +58,7 @@ UML Class Diagram for each subsystem in 3.ii
 **Appendix. Project Plan**
   - As of now we have a limited amount of time before the project delivery date. We've had to reevaluate priorities and fix our working dynamic. For now, we've decided to split up the work based on three objectives. 
     - Database: Originally, we were using .csv files for all of our information. We decided using a database may be the more efficient option for storing all of the information we gathered. 
-    - Sentiment Analysis: {ELEPHANT} 
-    - Data Visualization: {ELEPHANT} 
+    - Sentiment Analysis: Our sentiment analysis is currently only working with a portion of the keywords needed. This needs to be updated to work on all the data we have collected. 
+    - Data Visualization: This is the final step of our project. Once all the information has been analyzed, we then need to run a report to provide a visual. It would show aspects of our information such as the frequency of keywords, the positive/negative frequency of words, and more relevant information on the keywords. 
 1. Reference.
    - [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
