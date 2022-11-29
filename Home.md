@@ -1,5 +1,8 @@
 Welcome to the Donaldson-YouTube-Analysis wiki!
 
+#Description 
+The purpose of our system is to create a system to provide sentiment analysis on specific powertrains and companies for the Donaldson company. Donaldson wants to see the general public sentiments to certain keywords. Our system specifically looks through YouTube comments. It grabs comments from videos that match the keywords provided by Donaldson and then analyzes whether those comments learn more towards positive/negative/or neutral. Using that information, it then creates a report to provide a visual for Donaldson to see.
+
 # Team Members:
 [Minh Le](https://github.com/Rubee01)\
 [Dissy Vargas](https://github.com/dvargas10)\
