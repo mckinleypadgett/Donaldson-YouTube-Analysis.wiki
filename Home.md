@@ -19,6 +19,7 @@ The purpose of our system is to create a system to provide sentiment analysis on
 
 # Project Delivery
 * [User Manual](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/User-Manual)
+* [Installation ](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Installation)
 * [Presentation Slides](https://docs.google.com/presentation/d/1lwMgs8yBEGH_5P3QWY-ocDw2jvAPdYJBTrF1zg9g-d8/edit?usp=sharing)
 
 # Dr. Dogdu Course Wiki
