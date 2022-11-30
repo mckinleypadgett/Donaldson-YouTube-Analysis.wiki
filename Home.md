@@ -17,8 +17,9 @@ The purpose of our system is to create a system to provide sentiment analysis on
 * [Iteration 3: RAD and First Implementation](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-3:-RAD-and-First-Implementation)
 * [Iteration 4: Design](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-4:-Design)
 
-# Presentation Slides 
-[Presentation Slides](https://docs.google.com/presentation/d/1lwMgs8yBEGH_5P3QWY-ocDw2jvAPdYJBTrF1zg9g-d8/edit?usp=sharing)
+# Project Delivery
+* [User Manual](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/User-Manual)
+* [Presentation Slides](https://docs.google.com/presentation/d/1lwMgs8yBEGH_5P3QWY-ocDw2jvAPdYJBTrF1zg9g-d8/edit?usp=sharing)
 
 # Dr. Dogdu Course Wiki
 [https://github.com/edogdu/software-engineering-course](https://github.com/edogdu/software-engineering-course)
