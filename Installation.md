@@ -13,7 +13,7 @@ There are two options that are possible for the user. For Donaldson, we assumed 
 1. Go to Github.com https://github.com/ or to access our project page go to https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis
 1. Select the “<> Code” tab on the second level of tabs on the page. 
 1. Select the green colored “<>Code” button. It will populate a dropdown menu 
-1. Select “Download ZIP”. It will immediately start downloading on your personal device. It will be named
+1. Select “Download ZIP”. It will immediately start downloading on your personal device. It will be named {ELEPHANT}
 
 
 
