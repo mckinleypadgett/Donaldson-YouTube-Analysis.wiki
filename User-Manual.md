@@ -1,4 +1,4 @@
-# User Manual  
+ 
 This software was developed using Python and MySQL using the IDE Visual Studio Code. If you are running into issues, make sure you are using the necessary versions especially when installing the packages. 
  
 
