@@ -83,6 +83,9 @@ It also allows us to get the names and ids of all videos from a specific channel
 #### Sentiment Analysis
 [Sentiment.py](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Prototypes/Sentiment.py) is the portion of our code that takes the comments from each video and feeds it through the Vader Sentiment Analyzer. It also includes a formula developed by our team to add a weight to each comment to include the baseline Vader sentiment along with the number of likes a comment receives (to be interpreted as support for that comment).
 
+#### Data Visualization 
+
+[Data Visualization ](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/blob/main/Visualization/Donaldson%20Report.ipynb) is the part of our code that takes the sentiment analysis that was just conducted and putting it into a graph. In our case we organized the data by positive/negative/neutral/compound scores. Unfortunately, we didn't have time to do each individual powertrain, but we do have the collected analysis and will continue to work on that part of our software. 
 
 
 _References:_
