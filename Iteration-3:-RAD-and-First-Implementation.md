@@ -86,15 +86,9 @@ It also allows us to get the names and ids of all videos from a specific channel
 
 
 _References:_
-_[Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)_
-_[Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)_
-_[Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)_
-_[Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)_
-_[User Flow Tools and Templates](https://www.mockplus.com/blog/post/user-flow-tools)_
-_Example: [Online (mobile) Shop](https://overflow.io/s/JFYWDY?node=ea0b2b6b)_
-_Submission_
-_In the Wiki pages of the repo, create a page named “Iteration 3 - RAD and First Implementation”. Submit all requirements (above) in this page._
-_Wiki text should be formatted using markdown. See: [Adam's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for a few tips. Or https://github.com/tchapi/markdown-cheatsheet/blob/master/README.md._
-_You will need to make a well-organized and readable wiki page._
-_Use [draw.io](http://draw.io/) to draw UML Use Case Model, UML Class Diagrams (domain model) and Architecture, UML Sequence Diagram(s), UML State Chart Diagram(s)._
-_Print the wiki page as PDF and upload to BB._
+* _[Use Case Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Use%20Case%20Diagrams.pdf)_
+* _[Object/Domain Model Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/DomainModel-UML_short.pdf)_
+* _[Sequence Diagram Tutorial](http://csis.pace.edu/~marchese/SE616_New/Tutorials/Sequence%20Diagram%20Tutorial.pdf)_
+* _[Sommerville's Case Studies](https://iansommerville.com/software-engineering-book/case-studies/)_
+* _[User Flow Tools and Templates](https://www.mockplus.com/blog/post/user-flow-tools)_
+* _Example: [Online (mobile) Shop](https://overflow.io/s/JFYWDY?node=ea0b2b6b)_
