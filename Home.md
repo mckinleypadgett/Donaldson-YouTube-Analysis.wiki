@@ -10,13 +10,9 @@ The purpose of our system is to create a system to provide sentiment analysis on
 [Dissy Vargas](https://github.com/dvargas10)
 
 
-# Iterations:
-* [Iteration 1: Requirements](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-1:-Requirements)
-* [Iteration 2: Design](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-2:-Design)
-* [Iteration 3: RAD and First Implementation](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-3:-RAD-and-First-Implementation)
-* [Iteration 4: Design](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-4:-Design)
-
 # Project Delivery
+* [RAD](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-3:-RAD-and-First-Implementation)
+* [RDD](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Iteration-4:-Design)
 * [User Manual](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/User-Manual)
 * [Installation ](https://github.com/mckinleypadgett/Donaldson-YouTube-Analysis/wiki/Installation)
 * [Presentation Slides](https://docs.google.com/presentation/d/1lwMgs8yBEGH_5P3QWY-ocDw2jvAPdYJBTrF1zg9g-d8/edit?usp=sharing)
