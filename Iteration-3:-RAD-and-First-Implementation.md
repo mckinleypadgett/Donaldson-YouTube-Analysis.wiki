@@ -55,7 +55,6 @@ There is no current system for this at Donaldson as far as we are aware.
    - **Architecture**
 ![Donaldson Class Diagram](https://user-images.githubusercontent.com/16281716/198908767-13ee8570-57ed-46ad-b594-d342d9df9632.png)
    - **User interface—navigational paths and screen mock-ups (Due to time constraints, we have made the decision not to implement a User Interface. **
-![UISketches](https://user-images.githubusercontent.com/100322424/193494907-3bd1feb5-2d6f-4602-8836-3ec871b1cf6f.png)
 
 ## Glossary
    - YouTube API(Application Programming Interface): The YouTube API is what we use to incorporate functions used on the YouTube website onto our software. The API is what allows us to request information from YouTube and pull it so that we can run VADER analysis on it. 
