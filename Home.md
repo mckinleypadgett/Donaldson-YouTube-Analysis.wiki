@@ -7,7 +7,7 @@ The purpose of our system is to create a system to provide sentiment analysis on
 # Team Members:
 [Minh Le](https://github.com/Rubee01)\
 [McKinley Padgett](https://github.com/mckinleypadgett)\
-[Dissy Vargas](https://github.com/dvargas10)\
+[Dissy Vargas](https://github.com/dvargas10)
 
 
 # Iterations:
